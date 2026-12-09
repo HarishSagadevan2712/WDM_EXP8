@@ -1,7 +1,7 @@
 ### EX8 Web Scraping On E-commerce platform using BeautifulSoup
-### NAME: NIKSHITHA G
-### REG NO: 212223110031
-### DATE: 07.12.26
+### NAME: HARISH S
+### REG NO: 212224110022
+
 ### AIM: 
 To perform Web Scraping on Amazon using (beautifulsoup) Python.
 ### Description: 
